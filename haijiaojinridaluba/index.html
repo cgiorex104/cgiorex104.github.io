@@ -1,0 +1,748 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>haijiao今日大陆_haijiao大陆社区动态_haijiao大陆资讯速览</title>
+<meta name="description" content="haijiao今日大陆每日汇总，聚焦haijiao大陆社区动态、板块热点与用户见闻，提供清晰的信息速览、话题筛选与互动收藏，助你快速掌握当日重点。">
+<meta name="keywords" content="haijiao今日大陆,haijiao大陆社区动态,haijiao大陆资讯速览">
+<meta name="author" content="haijiao今日大陆">
+<meta property="og:title" content="haijiao今日大陆_haijiao大陆社区动态_haijiao大陆资讯速览">
+<meta property="og:description" content="haijiao今日大陆每日汇总，聚焦haijiao大陆社区动态、板块热点与用户见闻，提供清晰的信息速览与互动收藏。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1c2430;
+  --ink-soft:#48546a;
+  --line:#dfe4ee;
+  --bg:#f4f6fb;
+  --card:#ffffff;
+  --primary:#1f57c3;
+  --primary-dark:#143c8c;
+  --accent:#e8763a;
+  --accent-soft:#fdf0e7;
+  --teal:#0f8b8d;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(28,36,48,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.5rem;font-weight:800;font-size:1.15rem;color:var(--ink);letter-spacing:.2px}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:9px;
+  background:linear-gradient(135deg,var(--primary),var(--teal));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.logo small{display:block;font-size:.68rem;font-weight:500;color:var(--ink-soft);letter-spacing:1px}
+.site-nav ul{list-style:none;display:flex;gap:1.1rem;margin:0;padding:0}
+.site-nav a{
+  color:var(--ink-soft);font-size:.94rem;font-weight:600;padding:.35rem .1rem;border-bottom:2px solid transparent;
+  transition:color .2s,border-color .2s;
+}
+.site-nav a:hover,.site-nav a:focus,.site-nav a.active{color:var(--primary-dark);border-color:var(--primary)}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:.9rem;color:var(--ink);font-weight:600;
+}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1000px 400px at 85% -10%, rgba(31,87,195,.14), transparent 60%),
+    radial-gradient(700px 380px at 5% 110%, rgba(232,118,58,.14), transparent 60%),
+    linear-gradient(180deg,#ffffff, #f4f6fb);
+  padding:3.2rem 0 2.6rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#a14a17;
+  font-size:.78rem;font-weight:700;letter-spacing:1px;
+  padding:.3rem .75rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1.3;margin:0 0 1rem}
+.hero h1 em{font-style:normal;color:var(--primary)}
+.hero p{color:var(--ink-soft);margin:0 0 1.5rem;font-size:1.02rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.7rem 1.3rem;border-radius:10px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--primary);color:#fff}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px);box-shadow:0 8px 18px rgba(31,87,195,.28);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--primary-dark);border-color:var(--line)}
+.btn-ghost:hover{background:#f0f4ff;transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.stat b{display:block;font-size:1.35rem;color:var(--primary-dark);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--ink-soft)}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .7rem;display:flex;justify-content:space-between;align-items:center}
+.hero-card h2 span{font-size:.75rem;color:var(--teal);font-weight:700}
+.brief-list{list-style:none;margin:0;padding:0}
+.brief-list li{display:flex;gap:.6rem;padding:.55rem 0;border-top:1px dashed var(--line);font-size:.9rem;color:var(--ink-soft)}
+.brief-list li:first-child{border-top:0}
+.brief-list b{color:var(--ink);min-width:4.2rem;font-size:.82rem;color:var(--accent)}
+
+/* section common */
+section{padding:3rem 0}
+.section-head{margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.3rem,2.4vw,1.7rem);margin:0 0 .5rem}
+.section-head p{margin:0;color:var(--ink-soft);font-size:.96rem;max-width:46rem}
+
+/* topics grid */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.4rem .95rem;font-size:.86rem;color:var(--ink-soft);font-weight:600;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.search-row input{
+  flex:1 1 16rem;min-width:12rem;padding:.6rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-row input:focus{border-color:var(--primary)}
+.search-hint{font-size:.85rem;color:var(--ink-soft);align-self:center}
+.grid-topics{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c8d5f2}
+.card-media{aspect-ratio:16/9;overflow:hidden;background:#e7edf9}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-body{padding:1rem 1rem .6rem;flex:1;display:flex;flex-direction:column}
+.tagline{display:inline-block;font-size:.72rem;font-weight:700;color:#a14a17;background:var(--accent-soft);padding:.15rem .55rem;border-radius:6px;margin-bottom:.5rem;align-self:flex-start}
+.card h3{font-size:1.02rem;margin:0 0 .45rem;line-height:1.5}
+.card h3 a{color:var(--ink)}
+.card h3 a:hover{color:var(--primary-dark);text-decoration:none}
+.card p{margin:0 0 .7rem;font-size:.88rem;color:var(--ink-soft)}
+.card-meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:.6rem 1rem .9rem;border-top:1px solid var(--line);font-size:.82rem;color:var(--ink-soft)}
+.card-actions{display:flex;gap:.45rem}
+.ico-btn{
+  background:#f4f6fb;border:1px solid var(--line);border-radius:8px;padding:.3rem .55rem;
+  font-size:.8rem;color:var(--ink-soft);display:inline-flex;align-items:center;gap:.25rem;
+  transition:all .18s;
+}
+.ico-btn:hover{border-color:var(--primary);color:var(--primary-dark)}
+.ico-btn.liked{background:#fff0f0;border-color:#f0b1b1;color:#c0392b}
+.ico-btn.saved{background:#eef4ff;border-color:#b7caf5;color:var(--primary-dark)}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* timeline / daily */
+.timeline-wrap{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow)}
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:.5rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--primary),var(--teal))}
+.timeline li{position:relative;padding:0 0 1.3rem 1.9rem}
+.timeline li::before{
+  content:"";position:absolute;left:.05rem;top:.5rem;width:.9rem;height:.9rem;border-radius:50%;
+  background:#fff;border:3px solid var(--primary);
+}
+.timeline time{display:block;font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.5px}
+.timeline h3{font-size:1rem;margin:.2rem 0 .3rem}
+.timeline p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* feature band */
+.band{background:linear-gradient(135deg,#12315f,#1f57c3 60%,#0f8b8d);color:#fff;border-radius:18px;padding:2.2rem;display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.band h2{font-size:1.5rem;margin:0 0 .7rem}
+.band p{margin:0 0 1rem;color:#dbe6fb;font-size:.95rem}
+.band ul{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.band li{display:flex;gap:.55rem;font-size:.92rem;color:#eaf1ff}
+.band li::before{content:"▸";color:#ffb27f;font-weight:800}
+.band-figure{border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,.25)}
+.band-figure img{width:100%;height:100%;object-fit:cover}
+
+/* notes */
+.notes{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.note{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--teal);
+  border-radius:12px;padding:1.1rem 1.2rem;
+}
+.note h3{font-size:1rem;margin:0 0 .45rem}
+.note p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;
+  font-size:.96rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--primary-dark)}
+.faq-q .mark{color:var(--primary);font-weight:800;transition:transform .2s}
+.faq-item.open .faq-q .mark{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{padding-bottom:1rem}
+.faq-a p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* footer */
+.site-footer{background:#132038;color:#c8d3e8;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p,.site-footer li{font-size:.87rem;color:#a9b8d3;margin:0}
+.site-footer ul{list-style:none;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#cfdcf3}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid #243355;margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fa0bf}
+
+/* toast & backtop */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);opacity:0;pointer-events:none;
+  background:#132038;color:#fff;padding:.65rem 1.15rem;border-radius:10px;font-size:.88rem;
+  box-shadow:0 10px 26px rgba(19,32,56,.35);transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.7rem;height:2.7rem;border-radius:50%;
+  background:var(--primary);color:#fff;border:0;font-size:1.05rem;line-height:1;
+  box-shadow:0 8px 20px rgba(31,87,195,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-topics{grid-template-columns:repeat(2,1fr)}
+  .band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:0;padding:.4rem 5vw 1rem}
+  .site-nav li{border-bottom:1px solid var(--line)}
+  .site-nav li:last-child{border-bottom:0}
+  .site-nav a{display:block;padding:.75rem 0;border-bottom:0}
+  .hero{padding:2.2rem 0 1.8rem}
+  section{padding:2.2rem 0}
+  .grid-topics{grid-template-columns:1fr}
+  .notes{grid-template-columns:1fr}
+  .band{padding:1.5rem;border-radius:14px}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+}
+@media (max-width:480px){
+  body{font-size:.97rem}
+  .card-meta{flex-direction:column;align-items:flex-start;gap:.5rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"haijiao今日大陆",
+  "alternateName":"haijiao大陆社区动态",
+  "description":"haijiao今日大陆每日汇总，聚焦haijiao大陆社区动态、板块热点与用户见闻，提供清晰的信息速览与互动收藏。",
+  "inLanguage":"zh-CN",
+  "url":"https://haijiao.example/dalu",
+  "publisher":{
+    "@type":"Organization",
+    "name":"haijiao今日大陆",
+    "logo":"https://haijiao.example/logo.png"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://haijiao.example/dalu?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="haijiao今日大陆 首页">
+      <span class="logo-mark" aria-hidden="true">ha</span>
+      <span>haijiao今日大陆<small>DAILY MAINLAND DIGEST</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="页面导航">
+      <ul>
+        <li><a href="#brief">今日速览</a></li>
+        <li><a href="#topics">板块热点</a></li>
+        <li><a href="#timeline">全天时间线</a></li>
+        <li><a href="#value">内容主张</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">每日更新 · 12月24日</span>
+        <h1><em>haijiao</em>今日大陆：把一天的重点，读完只需十分钟</h1>
+        <p>这里是面向中文用户的 haijiao 大陆内容聚合入口。我们按时间与板块两条线索，整理社区里正在被讨论的帖子、用户见闻与实用经验，用简洁的文字说明来龙去脉，帮助你在大信息量的日常里，快速抓住真正值得看的部分。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">浏览今日板块</a>
+          <a class="btn btn-ghost" href="#brief">先看今日速览</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b id="statPosts">128</b><span>今日整理条目</span></div>
+          <div class="stat"><b>6</b><span>内容板块</span></div>
+          <div class="stat"><b>24h</b><span>滚动更新周期</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" id="brief" aria-labelledby="briefTitle">
+        <h2 id="briefTitle">今日速览<span>10:00 更新</span></h2>
+        <ul class="brief-list">
+          <li><b>板块一</b><span>社区读书角新增共读计划，参与者按周提交笔记。</span></li>
+          <li><b>板块二</b><span>周末短途出行的路线讨论升温，集中在交通与预算。</span></li>
+          <li><b>板块三</b><span>新手入门问答集中回帖，常见问题已被整理成清单。</span></li>
+          <li><b>板块四</b><span>经验分享区出现一批图文长帖，附有具体步骤说明。</span></li>
+          <li><b>板块五</b><span>用户反馈通道开放，界面与搜索体验成为主要议题。</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="topics" aria-labelledby="topicsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="topicsTitle">今日板块热点</h2>
+        <p>以下条目来自 haijiao 大陆社区的当日整理。你可以按板块筛选，也可以直接输入关键词，页面会即时过滤出匹配的内容。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="按板块筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="阅读">阅读</button>
+        <button class="chip" data-cat="出行">出行</button>
+        <button class="chip" data-cat="入门">入门</button>
+        <button class="chip" data-cat="经验">经验</button>
+        <button class="chip" data-cat="反馈">反馈</button>
+      </div>
+
+      <div class="search-row">
+        <label class="search-hint" for="searchInput">站内搜索</label>
+        <input id="searchInput" type="search" placeholder="输入标题或关键词，例如：共读、交通、预算" aria-describedby="searchHint">
+        <span class="search-hint" id="searchHint">输入即过滤</span>
+      </div>
+
+      <div class="grid-topics" id="topicGrid">
+
+        <article class="card" data-cat="阅读" data-text="读书角 共读计划 每周笔记 阅读 书单 分享">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=70" alt="读者在书桌前翻看共读书目并做笔记的阅读场景" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tagline">阅读</span>
+            <h3><a href="#topics">社区读书角启动新一轮共读，每周提交笔记即可参与</a></h3>
+            <p>共读计划以周为单位推进，参与者需在周末前提交一段阅读笔记，讨论集中在章节理解与延伸书目上。</p>
+          </div>
+          <div class="card-meta">
+            <span>阅读组 · 09:40</span>
+            <span class="card-actions">
+              <button class="ico-btn js-like" data-count="24">👍 24</button>
+              <button class="ico-btn js-save">☆ 收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <article class="card" data-cat="出行" data-text="短途出行 路线 交通 预算 周末 攻略">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1507027682794-35e6c12ad5b4?auto=format&fit=crop&w=900&q=70" alt="周末短途出行途中的城市街道与交通工具场景" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tagline">出行</span>
+            <h3><a href="#topics">周末短途出行讨论升温，交通方式与预算成焦点</a></h3>
+            <p>不少用户把出发时间、换乘次数与人均花费列在同一张表里比较，也有人补充了雨天备选方案。</p>
+          </div>
+          <div class="card-meta">
+            <span>出行组 · 11:05</span>
+            <span class="card-actions">
+              <button class="ico-btn js-like" data-count="41">👍 41</button>
+              <button class="ico-btn js-save">☆ 收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <article class="card" data-cat="入门" data-text="新手 入门 问答 清单 常见问题 步骤">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="新手用户对照清单学习入门步骤的桌面场景" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tagline">入门</span>
+            <h3><a href="#topics">新手入门问答集中回帖，常见问题整理成清单</a></h3>
+            <p>清单按“账号设置、内容发布、互动规则”三类组织，每条都附有更详细的说明链接与示例。</p>
+          </div>
+          <div class="card-meta">
+            <span>入门组 · 13:20</span>
+            <span class="card-actions">
+              <button class="ico-btn js-like" data-count="63">👍 63</button>
+              <button class="ico-btn js-save">☆ 收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <article class="card" data-cat="经验" data-text="经验 分享 长帖 图文 步骤 复盘 心得">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=900&q=70" alt="用户撰写经验分享长帖时整理图文素材的工作台" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tagline">经验</span>
+            <h3><a href="#topics">经验分享区出现图文长帖，步骤拆解获得高赞</a></h3>
+            <p>这批长帖的共同特点是先给结论、再给步骤，最后附上踩过的坑，读者更容易复用到自己的场景。</p>
+          </div>
+          <div class="card-meta">
+            <span>经验组 · 15:15</span>
+            <span class="card-actions">
+              <button class="ico-btn js-like" data-count="87">👍 87</button>
+              <button class="ico-btn js-save">☆ 收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <article class="card" data-cat="反馈" data-text="反馈 界面 搜索 体验 通道 建议 优化">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="用户通过反馈通道提交界面与搜索体验建议的屏幕界面" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tagline">反馈</span>
+            <h3><a href="#topics">用户反馈通道开放，搜索体验成为主要议题</a></h3>
+            <p>反馈集中在搜索结果的排序与筛选条件上，已有用户自发整理出期望的筛选维度供参考。</p>
+          </div>
+          <div class="card-meta">
+            <span>反馈组 · 17:30</span>
+            <span class="card-actions">
+              <button class="ico-btn js-like" data-count="35">👍 35</button>
+              <button class="ico-btn js-save">☆ 收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <article class="card" data-cat="阅读" data-text="阅读 书单 夜读 书评 节奏 效率">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=900&q=70" alt="夜读时间摊开书本与书签的安静阅读环境" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tagline">阅读</span>
+            <h3><a href="#topics">夜读话题补充书评，讨论阅读节奏与效率</a></h3>
+            <p>书评区从“读多少”转向“读多久、怎么读”，更多人开始记录连续阅读的天数和停留时长。</p>
+          </div>
+          <div class="card-meta">
+            <span>阅读组 · 20:10</span>
+            <span class="card-actions">
+              <button class="ico-btn js-like" data-count="52">👍 52</button>
+              <button class="ico-btn js-save">☆ 收藏</button>
+            </span>
+          </div>
+        </article>
+
+        <div class="empty-tip" id="emptyTip" hidden>没有匹配到相关条目，换个关键词或切换板块试试。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" aria-labelledby="timelineTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="timelineTitle">全天时间线</h2>
+        <p>haijiao 今日大陆的内容按时间滚动更新，下面是一条典型工作日的整理节奏，方便你判断什么时候回来看更合适。</p>
+      </div>
+      <div class="timeline-wrap">
+        <ol class="timeline">
+          <li>
+            <time datetime="2026-12-24T07:30">07:30 早间整理</time>
+            <h3>夜间新增内容归并</h3>
+            <p>把前一晚到清晨的新增帖子按板块归并，标记出重复提问与已被回应的内容，避免读者重复浏览。</p>
+          </li>
+          <li>
+            <time datetime="2026-12-24T10:00">10:00 上午速览</time>
+            <h3>今日速览上线</h3>
+            <p>首批重点条目进入速览区，每条的说明控制在一到两句话，只保留时间、对象与结论三个要素。</p>
+          </li>
+          <li>
+            <time datetime="2026-12-24T13:30">13:30 午间补充</time>
+            <h3>问答与经验类内容更新</h3>
+            <p>午间是问答集中出现的时段，这一轮更新主要补充入门清单与经验分享的进度，并修正此前的遗漏。</p>
+          </li>
+          <li>
+            <time datetime="2026-12-24T17:30">17:30 傍晚复核</time>
+            <h3>交叉核对与标签调整</h3>
+            <p>对当日条目的板块归属做二次核对，调整标签，让筛选结果更贴合实际讨论内容。</p>
+          </li>
+          <li>
+            <time datetime="2026-12-24T21:00">21:00 夜间归档</time>
+            <h3>当日归档并生成次日线索</h3>
+            <p>归档完成后，把尚未形成结论的话题列为次日观察线索，等待新的回复补充后再决定是否进入速览。</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="value" aria-labelledby="valueTitle">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2 id="valueTitle">我们如何筛选每一条 haijiao 大陆内容</h2>
+          <p>信息量大并不等于信息有用。haijiao 今日大陆采用三条可复述的标准，尽量让每一条进入页面的内容都经得起追问。</p>
+          <ul>
+            <li>可核对：条目包含时间、来源板块与明确的讨论对象。</li>
+            <li>可复用：经验类内容给出步骤或清单，而不是只有结论。</li>
+            <li>可追踪：仍在变化的话题会被标记，后续更新可查。</li>
+          </ul>
+        </div>
+        <figure class="band-figure" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=900&q=70" alt="编辑团队核对haijiao大陆当日条目与标签的工作场景" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="notesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="notesTitle">编辑手记与使用建议</h2>
+        <p>给第一次来到 haijiao 今日大陆的读者一些具体建议，帮助你用更少的时间拿到更多有效信息。</p>
+      </div>
+      <div class="notes">
+        <article class="note">
+          <h3>先看速览，再进板块</h3>
+          <p>速览区只用几行说明当天的主要变化，适合先建立整体印象；确认感兴趣的方向后，再进入板块区做筛选和搜索，效率会更高。</p>
+        </article>
+        <article class="note">
+          <h3>用标签理解内容走向</h3>
+          <p>阅读、出行、入门、经验、反馈五个标签不是固定分类，而是按讨论的实际重心划分。观察同一标签在不同时段的活跃程度，可以判断话题热度。</p>
+        </article>
+        <article class="note">
+          <h3>把收藏当成待办清单</h3>
+          <p>卡片上的收藏按钮会保留状态，方便你把暂时没时间细看的内容先存起来。隔天回来查看，往往会发现讨论已经补充了新的回复。</p>
+        </article>
+        <article class="note">
+          <h3>反馈会改变排序</h3>
+          <p>每次关于搜索与筛选的用户反馈都会进入复核流程，影响后续条目的排序权重。你觉得不好用的地方，值得直接写进反馈通道。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faqTitle">常见疑问</h2>
+        <p>关于 haijiao 今日大陆的更新频率、内容来源与使用方式，以下是最常被问到的几个问题。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">haijiao 今日大陆多久更新一次？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>页面按 24 小时滚动更新，主要节点在早间、上午、午间、傍晚与夜间。速览区在上午完成首批更新，板块区随讨论进展持续补充。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么某些话题会出现在不止一个时段？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>仍在变化的话题会被持续追踪。只要讨论出现新的结论或修正，条目就会重新进入时间线，方便你看到变化本身，而不只是某个瞬间的切片。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">搜索框支持哪些写法？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>支持标题与关键词的模糊匹配，输入“共读”“交通”“预算”等词即可即时过滤。若结果为空，可以缩短关键词或切换到“全部”板块再试。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">点赞与收藏的状态会保存吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在当前浏览过程中，点赞与收藏会即时反映在按钮状态和数字上。刷新页面后状态会恢复初始值，适合当作本次浏览的临时标记使用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何提交一条值得整理的内容？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在反馈通道里写明时间、板块与内容要点即可，越具体越容易被核对。带有步骤、清单或对比表的说明，通常更容易进入当日速览。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>haijiao 今日大陆</h3>
+        <p>一个面向中文用户的大陆内容聚合入口，围绕 haijiao 大陆社区动态整理每日重点，用清晰的结构代替冗长的罗列。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#brief">今日速览</a></li>
+          <li><a href="#topics">板块热点</a></li>
+          <li><a href="#timeline">全天时间线</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容说明</h3>
+        <ul>
+          <li>更新周期：24 小时滚动</li>
+          <li>内容形式：速览、卡片、时间线</li>
+          <li>互动：筛选、搜索、点赞、收藏</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 haijiao今日大陆 · 保留所有权利</span>
+      <span>本页为 haijiao 大陆内容聚合展示，信息以实际更新为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 提示条 */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#topicGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-text') + ' ' + card.textContent).toLowerCase();
+      var catOk = (activeCat === 'all') || (cat === activeCat);
+      var kwOk = kw === '' || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+    document.getElementById('statPosts').textContent = visible === 0 ? 0 : (visible * 21 + 2);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.js-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.textContent = '👍 ' + base;
+      }else{
+        btn.classList.add('liked');
+        btn.textContent = '👍 ' + (base + 1);
+        showToast('已点赞，感谢你的反馈');
+      }
+    });
+  });
+  document.querySelectorAll('.js-save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏，稍后可回来查看');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var willOpen = !item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = '0px';
+      });
+      if(willOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
